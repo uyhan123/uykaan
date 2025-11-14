@@ -1,0 +1,271 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 65vw;
+  height: 7vh;
+}
+nav a {
+  text-decoration: none;
+  color: rgb(12, 12, 12);
+}
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 65vw;
+  height: 93vh;
+  gap: 30px;
+}
+.boxes {
+  display: flex;
+  gap: 30px;
+}
+.box {
+  width: 32.5vw;
+  height: 42vh;
+  background-color: gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.box2 {
+}
+.boxes2 {
+  display: flex;
+  gap: 30px;
+}
+
+.cap1 {
+}
+.cap2 {
+}
+.cap3 {
+}
+.cap4 {
+}
+.stories {
+  display: flex;
+  gap: 65px;
+  margin: 30px;
+}
+.tom {
+  background-color: rgb(20, 18, 146);
+  height: 30px;
+  width: 30px;
+  text-align: center;
+  color: rgb(246, 248, 250);
+  border-radius: 20px;
+}
+.you1 {
+  background-image: url("1.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 200px;
+  height: 230px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  border-radius: 10px;
+  color: aliceblue;
+  opacity: 100%;
+}
+.you1 p {
+  font-size: 16px;
+  font-weight: 800;
+}
+.you2 p {
+  font-size: 16px;
+  font-weight: 800;
+}
+.you3 p {
+  font-size: 16px;
+  font-weight: 800;
+}
+.you4 p {
+  font-size: 16px;
+  font-weight: 800;
+}
+.you5 p {
+  font-size: 16px;
+  font-weight: 800;
+}
+.you6 p {
+  font-size: 16px;
+  font-weight: 800;
+}
+.you2 {
+  background-image: url("2.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 200px;
+  height: 230px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  border-radius: 10px;
+  color: aliceblue;
+  padding: 10px;
+}
+.you3 {
+  background-image: url("2.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 200px;
+  height: 230px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  border-radius: 10px;
+  color: aliceblue;
+  padding: 10px;
+}
+.you4 {
+  background-image: url("4.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 200px;
+  height: 230px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  border-radius: 10px;
+  color: aliceblue;
+  padding: 10px;
+}
+.you5 {
+  background-image: url("5.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 200px;
+  height: 230px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  border-radius: 10px;
+  color: aliceblue;
+  padding: 10px;
+}
+.you6 {
+  background-image: url("6.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 200px;
+  height: 230px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  border-radius: 10px;
+  color: aliceblue;
+  padding: 10px;
+}
+.goes {
+  display: flex;
+  color: rgb(26, 125, 224);
+  height: 5vh;
+  width: 65vw;
+  flex-direction: column;
+  gap: 14px;
+}
+.goswitch {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+.witch1 {
+  background-color: rgb(113, 164, 214);
+  height: 10px;
+  width: 150px;
+  text-align: center;
+  border-radius: 20px;
+  color: rgb(32, 99, 133);
+}
+.witch {
+  background-color: rgb(176, 179, 182);
+  height: 10px;
+  width: 150px;
+  text-align: center;
+  border-radius: 20px;
+  color: rgb(128, 130, 131);
+}
+
+.story {
+  background-color: blue;
+  color: white;
+  width: 80px;
+  height: 30px;
+  font-size: 25px;
+}
+.gogostory {
+  display: flex;
+  flex-direction: row;
+}
+.egnees {
+  width: 65vw;
+  display: flex;
+  justify-content: space-between;
+}
+.egnee1 {
+  width: 690px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  gap: 12px;
+}
+.egnee2 {
+  width: 20vw;
+  height: 1000px;
+}
+.helf {
+  display: flex;
+  gap: 30px;
+}
+.helf img {
+  border-radius: 5px;
+}
+.hi {
+  border-right: 2px;
+  border-color: black;
+  height: 700px;
+}
+.medee {
+  color: brown;
+  font-size: 35px;
+}
+.hial {
+  display: flex;
+  width: 18vw;
+  height: 100px;
+  border: 1px solid black;
+  font-size: 12px;
+  gap: 20px;
+  align-items: center;
+}
+.yria {
+  display: flex;
+  gap: 40px;
+}
